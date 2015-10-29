@@ -1,1 +1,1 @@
-![C:\Users\Admin\Desktop\1.jpg](11)
+![1](C:\Users\Admin\Desktop\1.jpg)
